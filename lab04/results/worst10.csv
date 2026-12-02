@@ -1,0 +1,11 @@
+rank,filename,true,pred,p_true,p_pred,correct,why
+1,Siamese_19.jpg,Siamese,Siamese,0.5681,0.5681,True,
+2,Birman_24.jpg,Birman,Birman,0.5791,0.5791,True,
+3,Siamese_110.jpg,Siamese,Siamese,0.5985,0.5985,True,
+4,Siamese_65.jpg,Siamese,Siamese,0.6043,0.6043,True,
+5,Birman_122.jpg,Birman,Birman,0.6047,0.6047,True,
+6,Birman_146.jpg,Birman,Birman,0.617,0.617,True,
+7,Birman_96.jpg,Birman,Birman,0.6479,0.6479,True,
+8,Birman_137.jpg,Birman,Birman,0.6669,0.6669,True,
+9,Birman_180.jpg,Birman,Birman,0.7406,0.7406,True,
+10,Birman_117.jpg,Birman,Birman,0.763,0.763,True,

@@ -1,0 +1,13 @@
+class,precision,recall,f1,support,model
+Birman,0.9286,0.9286,0.9286,28.0,baseline
+Siamese,0.9333,0.9333,0.9333,30.0,baseline
+basset_hound,1.0,1.0,1.0,28.0,baseline
+keeshond,1.0,1.0,1.0,29.0,baseline
+macro,0.9655,0.9655,0.9655,115.0,baseline
+accuracy,0.9652,0.9652,0.9652,115.0,baseline
+Birman,1.0,1.0,1.0,28.0,gradual_aug
+Siamese,1.0,1.0,1.0,30.0,gradual_aug
+basset_hound,1.0,1.0,1.0,28.0,gradual_aug
+keeshond,1.0,1.0,1.0,29.0,gradual_aug
+macro,1.0,1.0,1.0,115.0,gradual_aug
+accuracy,1.0,1.0,1.0,115.0,gradual_aug
