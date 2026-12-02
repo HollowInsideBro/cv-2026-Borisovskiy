@@ -10,7 +10,7 @@
 
 ## Данные
 
-Вариант 03: British_Shorthair, Russian_Blue, beagle и leonberger. Трудная пара варианта — British_Shorthair и Russian_Blue.
+Вариант 02: British_Shorthair, Russian_Blue, beagle и leonberger. Трудная пара варианта — British_Shorthair и Russian_Blue.
 
 | Выборка | British_Shorthair | Russian_Blue | beagle | leonberger | Всего |
 | --- | ---: | ---: | ---: | ---: | ---: |
