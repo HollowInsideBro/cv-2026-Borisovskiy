@@ -10,7 +10,7 @@
 
 ## Данные
 
-Вариант 02: Birman, seamese, beagle и leonberger. Трудная пара варианта — Birman и Seamese.
+Вариант 02: Birman, Seamese, Keeshond и Basset_Hound. Трудная пара варианта — Birman и Seamese.
 
 | Выборка | Birman | Seamese | Basset_Hound | Keeshond | Всего |
 | --- | ---: | ---: | ---: | ---: | ---: |
